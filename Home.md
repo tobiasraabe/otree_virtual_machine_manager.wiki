@@ -1,4 +1,4 @@
-Welcome to the otree_virtual_machine_manager wiki!
+# Welcome to the ovmm wiki!
 
 The main docs intended for users are published under https://otree-virtual-machine-manager.readthedocs.io/en/latest/.
 
